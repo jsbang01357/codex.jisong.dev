@@ -13,6 +13,7 @@
 - 책/브런치 통합 원고: `cnc_book_manuscript/`
 - 브런치 복붙용 원고: `brunch/posts/`
 - 최종 산출물: `output/CNCbook.md`, `output/CNCbook.docx`, `output/CNCbook.epub`, `output/CNCbook.pdf`
+- 영문 원고/산출물: `cnc_book_manuscript_en/`, `output/CNCbook.en.docx`, `output/CNCbook.en.epub`, `output/CNCbook.en.pdf`
 - 변환 기준: `00_management/cncbook_manifest.yaml`
 - 변환 스크립트: `00_management/scripts/build_cncbook.py`
 - 전체 출력 스크립트: `00_management/scripts/build_cncbook_outputs.sh`
@@ -23,11 +24,14 @@
 python3 00_management/scripts/build_cncbook.py check
 python3 00_management/scripts/build_cncbook.py build
 bash 00_management/scripts/build_cncbook_outputs.sh
+bash 00_management/scripts/build_cncbook_outputs.sh --english
 ```
 
 `build_cncbook.py build`는 통합 원고와 브런치 복붙용 파일을 생성합니다.
 
 `build_cncbook_outputs.sh`는 통합 원고를 바탕으로 `DOCX / EPUB / PDF`를 생성합니다. PDF는 XeLaTeX로 A5 판형에 맞춰 생성하며, KoPubWorld TTF 폴더가 있으면 아래처럼 지정할 수 있습니다.
+
+`--english`는 번역된 21개 장을 영문 통합 원고로 조립한 뒤 Georgia/Arial 조판으로 영문 산출물을 만듭니다. 공개 페이지에는 기계번역판임을 명시합니다.
 
 ```bash
 CNCBOOK_FONT_DIR=/absolute/path/to/KOPUBWORLD_TTF_FONTS2026 \

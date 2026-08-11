@@ -74,14 +74,15 @@
 \makeatother
 
 \usepackage{fancyhdr}
+\providecommand{\cncbookshorttitle}{코니춘}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyfoot[C]{\sffamily\fontsize{7.5}{9}\selectfont\color{CNCMuted}코니춘\enspace | \enspace\thepage}
+\fancyfoot[C]{\sffamily\fontsize{7.5}{9}\selectfont\color{CNCMuted}\cncbookshorttitle\enspace | \enspace\thepage}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 \fancypagestyle{plain}{%
   \fancyhf{}%
-  \fancyfoot[C]{\sffamily\fontsize{7.5}{9}\selectfont\color{CNCMuted}코니춘\enspace | \enspace\thepage}%
+  \fancyfoot[C]{\sffamily\fontsize{7.5}{9}\selectfont\color{CNCMuted}\cncbookshorttitle\enspace | \enspace\thepage}%
   \renewcommand{\headrulewidth}{0pt}%
   \renewcommand{\footrulewidth}{0pt}%
 }

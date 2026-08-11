@@ -13,11 +13,16 @@ PDF_OUT="$OUTPUT_DIR/CNCbook.pdf"
 REFERENCE_DOC="$BASE_DIR/user/의공모.docx"
 PAGEBREAK_FILTER="$BASE_DIR/00_management/scripts/cncbook_pagebreak.lua"
 PDF_HEADER="$BASE_DIR/00_management/cncbook_pdf_header.tex"
+PDF_HEADER_EN="$BASE_DIR/00_management/cncbook_pdf_header_en.tex"
 PDF_SANITIZE_FILTER="$BASE_DIR/00_management/scripts/cncbook_pdf_sanitize.lua"
+PDF_SANITIZE_FILTER_EN="$BASE_DIR/00_management/scripts/cncbook_pdf_sanitize_en.lua"
 PDF_LAYOUT_FILTER="$BASE_DIR/00_management/scripts/cncbook_pdf_layout.lua"
 PDF_FONT_DIR="$TMP_DIR/fonts"
 SKIP_PDF=0
 PDF_MODE="xelatex"
+LANGUAGE="ko"
+PDF_LANGUAGE_HEADER_ARGS=()
+PDF_LANGUAGE_FILTER_ARGS=()
 
 prepare_pdf_fonts() {
   local bundled_font_dir="${CNCBOOK_FONT_DIR:-$BASE_DIR/fonts/KOPUBWORLD_TTF_FONTS2026}"
@@ -54,9 +59,19 @@ while [[ $# -gt 0 ]]; do
       PDF_MODE="word"
       shift
       ;;
+    --english)
+      LANGUAGE="en"
+      BOOK_MD="$BASE_DIR/cnc_book_manuscript_en/book.md"
+      DOCX_OUT="$OUTPUT_DIR/CNCbook.en.docx"
+      EPUB_OUT="$OUTPUT_DIR/CNCbook.en.epub"
+      PDF_OUT="$OUTPUT_DIR/CNCbook.en.pdf"
+      PDF_LANGUAGE_HEADER_ARGS=(-H "$PDF_HEADER_EN")
+      PDF_LANGUAGE_FILTER_ARGS=(--lua-filter="$PDF_SANITIZE_FILTER_EN")
+      shift
+      ;;
     *)
       echo "알 수 없는 옵션: $1"
-      echo "사용법: bash 00_management/scripts/build_cncbook_outputs.sh [--skip-pdf|--word-pdf]"
+      echo "사용법: bash 00_management/scripts/build_cncbook_outputs.sh [--english] [--skip-pdf|--word-pdf]"
       exit 1
       ;;
   esac
@@ -66,7 +81,11 @@ mkdir -p "$OUTPUT_DIR" "$TMP_DIR"
 cd "$BASE_DIR"
 
 echo "1. CNCbook Markdown 산출물 생성 중..."
-python3 "$BASE_DIR/00_management/scripts/build_cncbook.py" build
+if [[ "$LANGUAGE" == "en" ]]; then
+  python3 "$BASE_DIR/00_management/scripts/build_cncbook_en.py"
+else
+  python3 "$BASE_DIR/00_management/scripts/build_cncbook.py" build
+fi
 
 if ! command -v pandoc >/dev/null 2>&1; then
   echo "오류: pandoc이 설치되어 있지 않아 DOCX/EPUB 빌드를 진행할 수 없습니다."
@@ -78,7 +97,7 @@ PANDOC_COMMON_ARGS=(
   --standalone
   --from markdown
   --lua-filter="$PAGEBREAK_FILTER"
-  --metadata=lang:ko
+  --metadata="lang:$LANGUAGE"
   --resource-path="$BASE_DIR:$BASE_DIR/cnc_book_manuscript:$BASE_DIR/CNC_gpt:$BASE_DIR/CNC_gpt/image"
 )
 
@@ -116,9 +135,11 @@ if [[ "$PDF_MODE" == "xelatex" ]]; then
   pandoc \
     "${PANDOC_COMMON_ARGS[@]}" \
     --lua-filter="$PDF_SANITIZE_FILTER" \
+    "${PDF_LANGUAGE_FILTER_ARGS[@]}" \
     --lua-filter="$PDF_LAYOUT_FILTER" \
     --pdf-engine=xelatex \
     -H "$PDF_HEADER" \
+    "${PDF_LANGUAGE_HEADER_ARGS[@]}" \
     -V papersize:a5 \
     -V fontsize=10pt \
     -o "$PDF_OUT"

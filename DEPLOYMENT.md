@@ -16,12 +16,12 @@
 
 ```bash
 mkdir -p tmp/pages-dist/assets tmp/pages-dist/downloads
-cp index.html styles.css .nojekyll tmp/pages-dist/
+cp index.html styles.css site.js .nojekyll tmp/pages-dist/
 cp assets/cncbook-cover.jpg tmp/pages-dist/assets/
-cp downloads/CNCbook.pdf tmp/pages-dist/downloads/
+cp downloads/CNCbook.pdf downloads/CNCbook.en.pdf tmp/pages-dist/downloads/
 ```
 
-Cloudflare Pages는 개별 파일을 최대 25MiB까지 받습니다. 배포 전에 `downloads/CNCbook.pdf`를 이 제한 아래로 유지합니다.
+Cloudflare Pages는 개별 파일을 최대 25MiB까지 받습니다. 배포 전에 한국어·영어 PDF를 모두 이 제한 아래로 유지합니다.
 
 ## 배포
 
@@ -38,6 +38,7 @@ wrangler pages deploy tmp/pages-dist \
 ```bash
 curl -I https://cnc.medicalframe.ai/
 curl -I https://cnc.medicalframe.ai/downloads/CNCbook.pdf
+curl -I https://cnc.medicalframe.ai/downloads/CNCbook.en.pdf
 ```
 
 정확한 바이너리 검증은 배포된 PDF와 로컬 공개 파일의 해시를 비교합니다.
@@ -47,3 +48,5 @@ curl -fsSL https://cnc.medicalframe.ai/downloads/CNCbook.pdf \
   -o /tmp/cncbook-live.pdf
 shasum -a 256 downloads/CNCbook.pdf /tmp/cncbook-live.pdf
 ```
+
+영문판도 같은 방식으로 `downloads/CNCbook.en.pdf`의 로컬/배포 해시를 비교합니다.

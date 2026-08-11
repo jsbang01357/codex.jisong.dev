@@ -95,6 +95,33 @@ h2 {
   gap: 8px 18px;
 }
 
+.topbar .language-switcher {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 7px;
+  background: rgba(10, 15, 26, 0.34);
+}
+
+.language-switcher button {
+  padding: 6px 9px;
+  border: 0;
+  border-radius: 5px;
+  color: rgba(255, 255, 255, 0.72);
+  background: transparent;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 850;
+  cursor: pointer;
+}
+
+.language-switcher button[aria-pressed="true"] {
+  color: var(--ink);
+  background: #ffffff;
+}
+
 .topbar a:not(.brand) {
   color: rgba(255, 255, 255, 0.86);
   font-size: 0.92rem;
@@ -142,6 +169,13 @@ h2 {
   font-size: 1.05rem;
   line-height: 1.75;
   word-break: keep-all;
+}
+
+.edition-note {
+  margin-top: 14px;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.86rem;
+  font-weight: 750;
 }
 
 .actions {
@@ -286,6 +320,14 @@ footer {
 
   .topbar div {
     gap: 8px 12px;
+  }
+
+  .topbar {
+    flex-direction: column;
+  }
+
+  .topbar div {
+    justify-content: flex-start;
   }
 
   .hero-content {
