@@ -36,7 +36,7 @@ python3 -m http.server 4174
 ## Deployment
 
 - 공개 도메인: `codex.jisong.dev`
-- 호스팅: Cloudflare Pages 프로젝트 `codex-jisong-dev`
+- 호스팅: Cloudflare Worker 정적 자산 `codex-jisong-dev` (`wrangler.jsonc`)
 - 저장소: `jsbang01357/codex.jisong.dev` (`main`)
 - 배포 방식: Wrangler로 정적 산출물 수동 업로드
 - 공개 PDF: `downloads/CNCbook.pdf`, `downloads/CNCbook.en.pdf`

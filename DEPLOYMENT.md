@@ -4,34 +4,32 @@
 
 - 저장소: `https://github.com/jsbang01357/codex.jisong.dev`
 - 기준 브랜치: `main`
-- Cloudflare Pages 프로젝트: `codex-jisong-dev`
-- Pages URL: `https://codex-jisong-dev.pages.dev`
+- Cloudflare Worker(정적 자산): `codex-jisong-dev` · 설정 `wrangler.jsonc`
+- workers.dev URL: `https://codex-jisong-dev.jsbang01357.workers.dev`
 - 커스텀 도메인: `codex.jisong.dev`
 
-이 Cloudflare Pages 프로젝트는 Git 공급자와 연결되어 있지 않습니다. `main` 푸시는 원천 저장소만 갱신하며 사이트를 자동 배포하지 않습니다.
+이 Worker는 Git과 연결되어 있지 않습니다. `main` 푸시는 원천 저장소만 갱신하며 사이트를 자동 배포하지 않습니다.
 
 ## 정적 배포 산출물
 
 공개 사이트 파일만 배포합니다. `book/` 전체를 업로드하지 않습니다.
 
 ```bash
-mkdir -p tmp/pages-dist/assets tmp/pages-dist/downloads
-cp index.html styles.css site.js .nojekyll tmp/pages-dist/
-cp assets/cncbook-cover.jpg tmp/pages-dist/assets/
-cp downloads/CNCbook.pdf downloads/CNCbook.en.pdf tmp/pages-dist/downloads/
+mkdir -p tmp/site-dist/assets tmp/site-dist/downloads
+cp index.html styles.css site.js .nojekyll tmp/site-dist/
+cp assets/cncbook-cover.jpg tmp/site-dist/assets/
+cp downloads/CNCbook.pdf downloads/CNCbook.en.pdf tmp/site-dist/downloads/
 ```
 
-Cloudflare Pages는 개별 파일을 최대 25MiB까지 받습니다. 배포 전에 한국어·영어 PDF를 모두 이 제한 아래로 유지합니다.
+Cloudflare 정적 자산은 개별 파일을 최대 25MiB까지 받습니다. 배포 전에 한국어·영어 PDF를 모두 이 제한 아래로 유지합니다.
 
 ## 배포
 
 ```bash
-wrangler pages deploy tmp/pages-dist \
-  --project-name codex-jisong-dev \
-  --branch main
+wrangler deploy
 ```
 
-`codex.jisong.dev` 커스텀 도메인은 이미 이 프로젝트에 연결되어 있습니다.
+`codex.jisong.dev` 커스텀 도메인은 `wrangler.jsonc`의 routes로 연결됩니다.
 
 ## 검증
 
