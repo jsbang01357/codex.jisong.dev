@@ -1,4 +1,4 @@
-# CNC MedicalFrame Site
+# codex.jisong.dev
 
 Static distribution site for **코니춘: Codex, 니 이름은 이제부터 춘식이여**.
 
@@ -35,9 +35,9 @@ python3 -m http.server 4174
 
 ## Deployment
 
-- 공개 도메인: `cnc.medicalframe.ai`
-- 호스팅: Cloudflare Pages 프로젝트 `cnc-medicalframe-ai`
-- 저장소: `MedicalFrame/cnc.medicalframe.ai` (`main`)
+- 공개 도메인: `codex.jisong.dev`
+- 호스팅: Cloudflare Pages 프로젝트 `codex-jisong-dev`
+- 저장소: `jsbang01357/codex.jisong.dev` (`main`)
 - 배포 방식: Wrangler로 정적 산출물 수동 업로드
 - 공개 PDF: `downloads/CNCbook.pdf`, `downloads/CNCbook.en.pdf`
 - 공개 표지: `assets/cncbook-cover.jpg`
