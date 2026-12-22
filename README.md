@@ -24,8 +24,16 @@ bash 00_management/scripts/build_cncbook_outputs.sh --english
 ```
 
 영문판은 Codex로 번역한 21개 장을 `book/cnc_book_manuscript_en/`에서 관리하며,
-`build_cncbook_en.py`가 영문 통합 원고를 조립합니다. 빌드 후 공개 PDF는 각각
-`downloads/CNCbook.pdf`, `downloads/CNCbook.en.pdf`로 복사합니다.
+`build_cncbook_en.py`가 영문 통합 원고를 조립합니다. 빌드한 영문 PDF는
+`downloads/CNCbook.en.pdf`로 복사합니다.
+
+한국어 공개 PDF는 2026년 12월 22일부터 [bookframe](https://github.com/jsbang01357/bookframe)으로
+조판합니다. 설정은 `book/book.json`입니다. 위 스크립트가 만드는 `book/output/CNCbook.pdf`는
+이전 조판이므로 `downloads/CNCbook.pdf`에 덮어쓰지 않습니다.
+
+```bash
+bookframe build book -o downloads/CNCbook.pdf
+```
 
 ## Local preview
 

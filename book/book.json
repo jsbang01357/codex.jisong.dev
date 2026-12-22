@@ -1,0 +1,10 @@
+{
+  "title": "Codex, 니 이름은 이제부터 춘식이여",
+  "title_lines": ["Codex,", "니 이름은 이제부터", "춘식이여"],
+  "subtitle": "침대에 누워 딸깍, “해줘”로 시작한 개인 AI 운영체계",
+  "author": "방지송",
+  "manuscript": ["cnc_book_manuscript/book.md"],
+  "cover": "output/cncbook_images/CNC_gpt_codex_choonsik_cover_text_ni_a99e4e8ab4.jpg",
+  "soft_breaks": "break",
+  "theme": {"navy": "#172A55", "accent": "#B9780E", "paper": "#F5F6FB", "line": "#DCE1EF"}
+}
