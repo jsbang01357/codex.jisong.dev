@@ -16,8 +16,8 @@
 
 ```bash
 mkdir -p tmp/site-dist/assets tmp/site-dist/downloads
-cp index.html styles.css site.js .nojekyll tmp/site-dist/
-cp assets/cncbook-cover.jpg tmp/site-dist/assets/
+cp index.html styles.css site.js booksite.js .nojekyll tmp/site-dist/
+cp assets/cncbook-cover.jpg assets/cover.webp assets/jisong.webp assets/booksite-sans.woff2 assets/booksite-sans-LICENSE.txt tmp/site-dist/assets/
 cp downloads/CNCbook.pdf downloads/CNCbook.en.pdf tmp/site-dist/downloads/
 ```
 
