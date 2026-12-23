@@ -1,117 +1,277 @@
 <!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="CNC: Codex, Your Name Is Choonsik Now. A free book by Jisong Bang about building a personal AI operating system."
-    />
-    <meta property="og:title" content="CNC · 코니춘 | 방지송" />
-    <meta
-      property="og:description"
-      content="A free Korean and English book by Jisong Bang about onboarding AI into a personal operating system."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/cncbook-cover.jpg" />
-    <meta name="theme-color" content="#172033" />
-    <title>CNC · 코니춘 | 방지송</title>
-    <link rel="icon" href="assets/cncbook-cover.jpg" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main>
-      <section class="hero" data-i18n-aria-label="heroLabel" aria-label="코니춘 책 소개">
-        <div class="hero-bg" aria-hidden="true"></div>
-        <nav class="topbar" aria-label="사이트 이동">
-          <a class="brand" href="https://jisong.dev/">방지송</a>
-          <div>
-            <a href="#about" data-i18n="navAbout">책 소개</a>
-            <a href="#rights" data-i18n="navRights">배포 조건</a>
-            <a href="downloads/CNCbook.pdf" data-download-link data-i18n="navPdf">PDF</a>
-            <a href="https://github.com/jsbang01357/codex.jisong.dev" target="_blank" rel="noreferrer"
-              >GitHub</a
-            >
-            <div class="language-switcher" role="group" aria-label="Language">
-              <button type="button" data-set-lang="ko" aria-pressed="true">한국어</button>
-              <button type="button" data-set-lang="en" aria-pressed="false">English</button>
-            </div>
-          </div>
-        </nav>
-
-        <div class="hero-content">
-          <p class="eyebrow">Jisong Bang · Open Book</p>
-          <h1 data-i18n="title">코니춘</h1>
-          <p class="subtitle" data-i18n="subtitle">Codex, 니 이름은 이제부터 춘식이여</p>
-          <p class="lead" data-i18n="lead">
-            AI를 단순한 도구가 아니라 함께 일하는 운영체계로 온보딩하는 법을,
-            실제 작업 기록과 시행착오를 통해 정리한 무료 교육자료입니다.
-          </p>
-          <p class="edition-note" data-i18n="editionNote">한국어 원문</p>
-          <div class="actions" data-i18n-aria-label="downloadLabel" aria-label="다운로드">
-            <a class="primary" href="downloads/CNCbook.pdf" download data-download-link data-i18n="downloadPdf">PDF 다운로드</a>
-            <a class="secondary" href="#rights" data-i18n="viewRights">배포 조건 보기</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="info-band" id="about">
-        <div class="book-cover">
-          <img src="assets/cncbook-cover.jpg" data-i18n-alt="coverAlt" alt="Codex, 니 이름은 이제부터 춘식이여 표지" />
-        </div>
-        <div class="book-info">
-          <p class="eyebrow">About</p>
-          <h2 data-i18n="aboutTitle">AI 활용은 프롬프트 묘기가 아니라, 일을 맡기는 구조입니다.</h2>
-          <p data-i18n="aboutBody">
-            이 책은 침대에 누워 “해줘”라고 말하고 싶었던 마음에서 출발해,
-            프롬프트, 파이프라인, 기록, 검수, 책임의 구조를 하나의 개인 AI
-            운영체계로 묶어낸 기록입니다.
-          </p>
-          <dl>
-            <div>
-              <dt data-i18n="authorLabel">저자</dt>
-              <dd data-i18n="authorValue">방지송</dd>
-            </div>
-            <div>
-              <dt data-i18n="publisherLabel">제작</dt>
-              <dd data-i18n="publisherValue">방지송</dd>
-            </div>
-            <div>
-              <dt data-i18n="editorLabel">편집</dt>
-              <dd data-i18n="editorValue">춘식이</dd>
-            </div>
-            <div>
-              <dt data-i18n="formatLabel">형식</dt>
-              <dd data-i18n="formatValue">A5 PDF 무료 배포판</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="rights-band" id="rights">
-        <div>
-          <p class="eyebrow">Distribution</p>
-          <h2 data-i18n="rightsTitle">무료 배포 · 무단도용 금지</h2>
-        </div>
-        <p data-i18n="rightsBody">
-          이 자료는 방지송이 펴낸 교육자료로 무료 배포합니다. 개인 학습과
-          비영리 교육 목적의 열람 및 공유는 허용하지만, 출처와 권리 고지는
-          함께 보존해야 합니다.
-        </p>
-        <ul>
-          <li data-i18n="rightsItem1">저작권 및 배포 명의는 저자 방지송에게 있습니다.</li>
-          <li data-i18n="rightsItem2">무단 전재, 표절, 출처 삭제, 유료 판매, 상업적 재배포를 허용하지 않습니다.</li>
-          <li data-i18n="rightsItem3">원문을 수정해 자체 제작 자료처럼 배포하거나 기관 자료로 재포장할 수 없습니다.</li>
-          <li data-i18n="rightsItem4">교육 현장에서 사용할 때는 자료명과 저자(방지송) 출처를 함께 표시해 주세요.</li>
-        </ul>
-      </section>
-    </main>
-
-    <footer>
-      <span data-i18n="footerRights">© 2026 방지송. 저작권 및 배포 명의: 저자 방지송.</span>
-      <a href="https://jisong.dev/contact/">jisong.dev</a>
-      <a href="https://github.com/jsbang01357/codex.jisong.dev" target="_blank" rel="noreferrer">GitHub</a>
-    </footer>
-    <script src="site.js"></script>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CNC: Codex, Your Name Is Choonsik Now. A free book by Jisong Bang about building a personal AI operating system.">
+<link rel="canonical" href="https://codex.jisong.dev/">
+<meta property="og:title" content="CNC · 코니춘 | 방지송">
+<meta property="og:description" content="A free Korean and English book by Jisong Bang about onboarding AI into a personal operating system.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://codex.jisong.dev/">
+<meta property="og:image" content="https://codex.jisong.dev/assets/cncbook-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#11162b">
+<title>CNC · 코니춘 | 방지송</title>
+<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon.png">
+<link rel="preload" href="assets/booksite-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="booksite.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://codex.jisong.dev/#book",
+  "name": "Codex, 니 이름은 이제부터 춘식이여",
+  "url": "https://codex.jisong.dev/",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "numberOfPages": 375,
+  "isAccessibleForFree": true,
+  "image": "https://codex.jisong.dev/assets/cncbook-cover.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "방지송",
+    "url": "https://jisong.dev/"
+  },
+  "alternateName": [
+    "코니춘",
+    "Codex, Your Name Is Choonsik Now"
+  ]
+}
+</script>
+</head>
+<body class="bk">
+<a class="j-skip" href="#main" data-i18n="skip">본문으로 건너뛰기</a>
+<header class="bk-header" data-theme="dark">
+<div class="bk-wrap bk-header__row">
+<a class="bk-logo" href="#main"><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="#f3c66f" d="M6 15 8 4l7 5h6l7-5 2 11v7q0 9-12 9T6 22z"/><rect x="9" y="14" width="18" height="10" rx="5" fill="#1b1a2c"/><circle cx="14.5" cy="19" r="1.7" fill="#f3c66f"/><circle cx="21.5" cy="19" r="1.7" fill="#f3c66f"/></svg><span data-i18n="title">코니춘</span></a>
+<nav class="bk-nav" id="sections" aria-label="사이트 이동" data-i18n-aria-label="navLabel">
+<a href="#about" data-i18n="navAbout">책 소개</a>
+<a href="#contents" data-i18n="navContents">목차</a>
+<a href="#rights" data-i18n="navRights">배포 조건</a>
+<a href="downloads/CNCbook.pdf" data-download-link data-i18n="navPdf">PDF</a>
+<a href="https://github.com/jsbang01357/codex.jisong.dev" target="_blank" rel="noreferrer">GitHub</a>
+</nav>
+<div class="bk-header__side">
+<div class="bk-lang" role="group" aria-label="Language">
+<button type="button" data-set-lang="ko" aria-pressed="true">한국어</button>
+<button type="button" data-set-lang="en" aria-pressed="false">English</button>
+</div>
+<button class="bk-menu" type="button" aria-expanded="false" aria-controls="sections" aria-label="메뉴" data-i18n-aria-label="menuLabel"><span></span><span></span></button>
+</div>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<section class="bk-hero" data-theme="dark" data-i18n-aria-label="heroLabel" aria-label="코니춘 책 소개">
+<div class="bk-wrap bk-hero__grid">
+<div>
+<p class="bk-byline"><span data-i18n="byline">방지송 지음</span><span data-i18n="editionNote">한국어 원문</span></p>
+<h1 data-i18n="title">코니춘</h1>
+<p class="bk-subtitle" data-i18n="subtitle">Codex, 니 이름은 이제부터 춘식이여</p>
+<p class="bk-lead" data-i18n="lead">AI를 단순한 도구가 아니라 함께 일하는 운영체계로 온보딩하는 법을, 실제 작업 기록과 시행착오를 통해 정리한 무료 교육자료입니다.</p>
+<div class="bk-cta" data-i18n-aria-label="downloadLabel" aria-label="다운로드" role="group">
+<a class="j-btn" href="downloads/CNCbook.pdf" download data-download-link><svg class="bk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" /></svg><span data-i18n="downloadPdf">PDF 다운로드</span></a>
+<a class="j-btn j-btn--secondary" href="#rights" data-i18n="viewRights">배포 조건 보기</a>
+</div>
+</div>
+<div class="bk-stage" role="group" aria-label="표지 둘러보기" data-i18n-aria-label="stageLabel" style="--spine: #16245c">
+<div class="bk-space">
+<div class="bk-book">
+<img class="bk-book__front" src="assets/cover.webp" width="720" height="1081" alt="Codex, 니 이름은 이제부터 춘식이여 표지" fetchpriority="high" draggable="false" data-i18n-alt="coverAlt">
+<div class="bk-book__spine" aria-hidden="true"><span>Codex, 니 이름은 이제부터 춘식이여</span><span>방지송</span></div>
+<div class="bk-book__pages" aria-hidden="true"></div>
+</div>
+<button type="button" class="bk-turn" hidden aria-label="책 돌려 보기" aria-describedby="book-guide" aria-keyshortcuts="ArrowLeft ArrowRight Home End" data-i18n-aria-label="turnLabel"></button>
+</div>
+<p class="bk-guide" id="book-guide" data-i18n="turnGuide">좌우로 끌거나 눌러 보세요</p>
+<div class="bk-faces" role="group" aria-label="표지 방향" hidden data-i18n-aria-label="facesLabel">
+<button type="button" data-face="front" aria-pressed="true" data-i18n="faceFront">앞표지</button>
+<button type="button" data-face="spine" aria-pressed="false" data-i18n="faceSpine">책등</button>
+</div>
+</div>
+</div>
+</section>
+<nav class="bk-index" aria-label="빠른 이동" data-i18n-aria-label="indexLabel">
+<div class="bk-wrap">
+<a href="#about"><small>01</small><strong data-i18n="navAbout">책 소개</strong><span aria-hidden="true">↘</span></a>
+<a href="#contents"><small>02</small><strong data-i18n="indexContents">목차에서 바로 읽기</strong><span aria-hidden="true">↘</span></a>
+<a href="#rights"><small>03</small><strong data-i18n="indexRights">무료 배포 조건</strong><span aria-hidden="true">↘</span></a>
+</div>
+</nav>
+<section class="bk-block" id="about" aria-labelledby="about-title">
+<div class="bk-wrap bk-split">
+<div>
+<p class="bk-eyebrow" data-i18n="navAbout">책 소개</p>
+<h2 id="about-title" data-i18n="aboutTitle">AI 활용은 프롬프트 묘기가 아니라, 일을 맡기는 구조입니다.</h2>
+<p class="bk-lede" data-i18n="aboutBody">이 책은 침대에 누워 ‘해줘’라고 말하고 싶었던 마음에서 출발해, 프롬프트, 파이프라인, 기록, 검수, 책임의 구조를 하나의 개인 AI 운영체계로 묶어낸 기록입니다.</p>
+</div>
+<dl class="bk-facts">
+<div><dt data-i18n="authorLabel">저자</dt><dd data-i18n="authorValue">방지송</dd></div>
+<div><dt data-i18n="publisherLabel">제작</dt><dd data-i18n="publisherValue">방지송</dd></div>
+<div><dt data-i18n="editorLabel">편집</dt><dd data-i18n="editorValue">춘식이</dd></div>
+<div><dt data-i18n="formatLabel">형식</dt><dd data-i18n="formatValue">A5 PDF 무료 배포판</dd></div>
+</dl>
+</div>
+</section>
+<section class="bk-block bk-block--soft" id="contents" aria-labelledby="contents-title">
+<div class="bk-wrap bk-split bk-split--index">
+<div>
+<p class="bk-eyebrow" data-i18n="navContents">목차</p>
+<h2 id="contents-title" data-i18n="contentsTitle">여섯 부, 스물한 편</h2>
+<p class="bk-lede" data-i18n="contentsNote">장을 누르면 PDF의 해당 쪽이 열립니다.</p>
+</div>
+<div data-lang-block="ko">
+<div class="bk-toc">
+<a class="bk-toc__single" href="downloads/CNCbook.pdf#page=5"><small>프롤로그</small>침대에 누워 딸깍, “해줘”라고 말하고 싶었다 <span>5쪽</span></a>
+<details open>
+<summary><small>01</small>춘식이를 온보딩하다</summary>
+<ol>
+<li><a href="downloads/CNCbook.pdf#page=16">2. Codex, 니 이름은 이제부터 춘식이여 <span>16쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>02</small>AI에게 일을 시키는 법</summary>
+<ol>
+<li><a href="downloads/CNCbook.pdf#page=30">3. AI에게 일을 맡긴다는 건, 좋은 상사가 되는 일이다 <span>30쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=43">4. 프롬프트는 주문이 아니라 업무 명세서다 <span>43쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=58">5. AI는 평균적 작업자다 <span>58쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=72">6. ChatGPT는 편집장, Codex는 시공팀 <span>72쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=85">7. 긴 작업은 프롬프트보다 파이프라인이 먼저다 <span>85쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>03</small>개인 AI 운영체계</summary>
+<ol>
+<li><a href="downloads/CNCbook.pdf#page=102">8. AI 대화는 Inbox다 <span>102쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=114">9. AI 대화는 Distiller다 <span>114쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=131">10. Markdown으로 남기지 않으면 고급 수다로 끝난다 <span>131쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=149">11. lessons.md: 경험을 재사용 가능한 원칙으로 바꾸기 <span>149쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=169">12. Active Package와 Cold Storage <span>169쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>04</small>업무를 재배치하다</summary>
+<ol>
+<li><a href="downloads/CNCbook.pdf#page=184">13. 나는 OCR을 했고, 왕조교는 분류했고, 원장은 판단했다 <span>184쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=205">14. LLM은 왕이 아니라 Adapter다 <span>205쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=227">15. Raw Layer를 읽지 않는 시대 <span>227쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>05</small>자동화의 경계선</summary>
+<ol>
+<li><a href="downloads/CNCbook.pdf#page=248">16. 자동화의 핵심은 자동화하지 않을 것을 정하는 일이다 <span>248쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=272">17. Human-in-the-loop는 장식이 아니다 <span>272쪽</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>06</small>평균 밖의 인간</summary>
+<ol>
+<li><a href="downloads/CNCbook.pdf#page=295">18. Neurodivergent 사고는 평균 밖의 안테나다 <span>295쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=319">19. 발산은 AI에게, 실행은 좁힌다 <span>319쪽</span></a></li>
+<li><a href="downloads/CNCbook.pdf#page=341">20. AI 시대의 의사: 판단보다 책임이 남는다 <span>341쪽</span></a></li>
+</ol>
+</details>
+<a class="bk-toc__single" href="downloads/CNCbook.pdf#page=363"><small>에필로그</small>춘식이는 귀엽지만, 버튼은 내가 누른다 <span>363쪽</span></a>
+</div>
+</div>
+<div data-lang-block="en" lang="en" hidden>
+<div class="bk-toc">
+<a class="bk-toc__single" href="downloads/CNCbook.en.pdf#page=7"><small>Prologue</small>1. Clicking from Bed, I Wanted to Say, “Do It for Me” <span>p. 7</span></a>
+<details open>
+<summary><small>01</small>Onboarding Choonsik</summary>
+<ol>
+<li><a href="downloads/CNCbook.en.pdf#page=20">2. Codex, Your Name Is Choonsik Now <span>p. 20</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>02</small>How to Delegate Work to AI</summary>
+<ol>
+<li><a href="downloads/CNCbook.en.pdf#page=34">3. Delegating Work to AI Means Becoming a Good Manager <span>p. 34</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=50">4. A Prompt Is a Work Specification, Not an Order <span>p. 50</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=66">5. AI Is an Average Worker <span>p. 66</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=80">6. ChatGPT Is the Editor-in-Chief, Codex Is the Construction Crew <span>p. 80</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=93">7. For Long Tasks, Build the Pipeline Before the Prompt <span>p. 93</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>03</small>A Personal AI Operating System</summary>
+<ol>
+<li><a href="downloads/CNCbook.en.pdf#page=111">8. AI Conversations Are an Inbox <span>p. 111</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=124">9. AI Conversations Are a Distiller <span>p. 124</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=143">10. Without Markdown, It Ends as High-Level Chitchat <span>p. 143</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=162">11. lessons.md: Turning Experience into Reusable Principles <span>p. 162</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=185">12. Active Packages and Cold Storage <span>p. 185</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>04</small>Redistributing Work</summary>
+<ol>
+<li><a href="downloads/CNCbook.en.pdf#page=202">13. I Did OCR, Teaching Assistant Wang Classified, and the Director Judged <span>p. 202</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=224">14. The LLM Is Not King. It Is an Adapter <span>p. 224</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=246">15. The Age of Not Reading the Raw Layer <span>p. 246</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>05</small>The Boundary of Automation</summary>
+<ol>
+<li><a href="downloads/CNCbook.en.pdf#page=266">16. The Heart of Automation Is Deciding What Not to Automate <span>p. 266</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=290">17. Human-in-the-loop Is Not Decoration <span>p. 290</span></a></li>
+</ol>
+</details>
+<details>
+<summary><small>06</small>Humans Outside the Average</summary>
+<ol>
+<li><a href="downloads/CNCbook.en.pdf#page=315">18. Neurodivergent Thinking Is an Antenna Outside the Average <span>p. 315</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=342">19. Let AI Diverge, Keep Execution Narrow <span>p. 342</span></a></li>
+<li><a href="downloads/CNCbook.en.pdf#page=365">20. The Doctor in the Age of AI: Responsibility Outlasts Judgment <span>p. 365</span></a></li>
+</ol>
+</details>
+<a class="bk-toc__single" href="downloads/CNCbook.en.pdf#page=389"><small>Epilogue</small>21. Choonsik Is Cute, but I Press the Button <span>p. 389</span></a>
+</div>
+</div>
+</div>
+</section>
+<section class="bk-block" id="rights" aria-labelledby="rights-title">
+<div class="bk-wrap bk-split">
+<div>
+<p class="bk-eyebrow" data-i18n="navRights">배포 조건</p>
+<h2 id="rights-title" data-i18n="rightsTitle">무료 배포 · 무단도용 금지</h2>
+<p class="bk-lede" data-i18n="rightsBody">이 자료는 방지송이 펴낸 교육자료로 무료 배포합니다. 개인 학습과 비영리 교육 목적의 열람 및 공유는 허용하지만, 출처와 권리 고지는 함께 보존해야 합니다.</p>
+</div>
+<ul class="bk-list">
+<li data-i18n="rightsItem1">저작권 및 배포 명의는 저자 방지송에게 있습니다.</li>
+<li data-i18n="rightsItem2">무단 전재, 표절, 출처 삭제, 유료 판매, 상업적 재배포를 허용하지 않습니다.</li>
+<li data-i18n="rightsItem3">원문을 수정해 자체 제작 자료처럼 배포하거나 기관 자료로 재포장할 수 없습니다.</li>
+<li data-i18n="rightsItem4">교육 현장에서 사용할 때는 자료명과 저자(방지송) 출처를 함께 표시해 주세요.</li>
+</ul>
+</div>
+</section>
+<section class="bk-block bk-block--soft" id="author" aria-labelledby="author-title">
+<div class="bk-wrap"><div class="bk-author">
+<img src="assets/jisong.webp" alt="저자 방지송" width="640" height="823" loading="lazy" data-i18n-alt="authorAlt">
+<div>
+<p class="bk-eyebrow" data-i18n="authorHeading">저자 소개</p>
+<h2 id="author-title" data-i18n="authorValue">방지송</h2>
+<p class="bk-lede" data-i18n="authorBio">고려대학교에서 건축사회환경공학을 전공하고 건국대학교 의학전문대학원에서 의학을 공부했습니다. 10년 가까이 학생들을 가르쳤고, 의료 AI 기업을 창업해 진료실에서 쓰는 소프트웨어를 만들고 있습니다.</p>
+<a class="bk-link" href="https://jisong.dev/"><span data-i18n="authorHome">방지송 홈페이지</span> <svg class="bk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12" /></svg></a>
+</div>
+</div></div>
+</section>
+<section class="bk-block bk-close" data-theme="dark" aria-labelledby="close-title">
+<div class="bk-wrap">
+<h2 id="close-title" data-i18n="subtitle">Codex, 니 이름은 이제부터 춘식이여</h2>
+<p class="bk-lede" data-i18n="formatValue">A5 PDF 무료 배포판</p>
+<div class="bk-cta"><a class="j-btn" href="downloads/CNCbook.pdf" download data-download-link><svg class="bk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" /></svg><span data-i18n="downloadPdf">PDF 다운로드</span></a></div>
+</div>
+</section>
+</main>
+<footer class="bk-footer" data-theme="dark">
+<div class="bk-wrap"><span data-i18n="footerRights">© 2026 방지송. 저작권 및 배포 명의: 저자 방지송.</span><div><a href="https://jisong.dev/contact/">jisong.dev</a><a href="https://github.com/jsbang01357/codex.jisong.dev" target="_blank" rel="noreferrer">GitHub</a></div></div>
+</footer>
+<script src="site.js"></script>
+</body>
 </html>

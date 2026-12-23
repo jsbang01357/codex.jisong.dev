@@ -31,6 +31,26 @@ const translations = {
     rightsItem4: "교육 현장에서 사용할 때는 자료명과 저자(방지송) 출처를 함께 표시해 주세요.",
     footerRights: "© 2026 방지송. 저작권 및 배포 명의: 저자 방지송.",
     downloadPath: "downloads/CNCbook.pdf",
+    skip: "본문으로 건너뛰기",
+    navLabel: "사이트 이동",
+    menuLabel: "메뉴",
+    indexLabel: "빠른 이동",
+    navContents: "목차",
+    byline: "방지송 지음",
+    indexContents: "목차에서 바로 읽기",
+    indexRights: "무료 배포 조건",
+    contentsTitle: "여섯 부, 스물한 편",
+    contentsNote: "장을 누르면 PDF의 해당 쪽이 열립니다.",
+    stageLabel: "표지 둘러보기",
+    turnLabel: "책 돌려 보기",
+    turnGuide: "좌우로 끌거나 눌러 보세요",
+    facesLabel: "표지 방향",
+    faceFront: "앞표지",
+    faceSpine: "책등",
+    authorHeading: "저자 소개",
+    authorAlt: "저자 방지송",
+    authorBio: "고려대학교에서 건축사회환경공학을 전공하고 건국대학교 의학전문대학원에서 의학을 공부했습니다. 10년 가까이 학생들을 가르쳤고, 의료 AI 기업을 창업해 진료실에서 쓰는 소프트웨어를 만들고 있습니다.",
+    authorHome: "방지송 홈페이지",
   },
   en: {
     pageTitle: "CNC: Your Name Is Choonsik Now | Jisong Bang",
@@ -64,6 +84,26 @@ const translations = {
     rightsItem4: "When using it in an educational setting, display the title and credit the author, Jisong Bang, as the source.",
     footerRights: "© 2026 Jisong Bang. Copyright and distribution: the author, Jisong Bang.",
     downloadPath: "downloads/CNCbook.en.pdf",
+    skip: "Skip to content",
+    navLabel: "Site",
+    menuLabel: "Menu",
+    indexLabel: "Quick links",
+    navContents: "Contents",
+    byline: "By Jisong Bang",
+    indexContents: "Read from the contents",
+    indexRights: "Free distribution terms",
+    contentsTitle: "Six parts, twenty-one pieces",
+    contentsNote: "Select a chapter to open its page in the PDF.",
+    stageLabel: "Look around the cover",
+    turnLabel: "Turn the book",
+    turnGuide: "Drag sideways or tap",
+    facesLabel: "Cover side",
+    faceFront: "Front",
+    faceSpine: "Spine",
+    authorHeading: "Author",
+    authorAlt: "Jisong Bang, the author",
+    authorBio: "Jisong Bang studied civil, architectural and environmental engineering at Korea University and medicine at Konkuk University School of Medicine. After nearly ten years of teaching students, Jisong founded a medical AI company and builds software for the consultation room.",
+    authorHome: "Jisong Bang’s website",
   },
 };
 
@@ -97,6 +137,9 @@ function setLanguage(language, remember = false) {
   });
   document.querySelectorAll("[data-download-link]").forEach((element) => {
     element.href = copy.downloadPath;
+  });
+  document.querySelectorAll("[data-lang-block]").forEach((block) => {
+    block.hidden = block.dataset.langBlock !== language;
   });
   document.querySelectorAll("[data-set-lang]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.setLang === language));
